@@ -1,0 +1,41 @@
+id,date,age,year,department,sleep_hours,stress_level,satisfaction,recommend,comment
+15,2026-07-04,27,1,Science,7,5,4,Maybe,Professors are supportive
+18,2026-07-06,18,3,Science,5,7,2,Yes,Need more study spaces
+2,2026-07-09,60,2,Arts,16.0,1,5,Yes,"Mature student, loving it"
+25,2026-07-15,27,1,Computer Science,8,3,4,Yes,Professors are supportive
+10,2026-07-16,20,1,Medicine,6.5,6,3,Yes,Too much homework
+7,2026-07-19,17,2,Science,7.5,4,3,No,Need more study spaces
+19,2026-07-19,25,2,Business,5.5,2,5,Maybe,
+35,2026-07-19,20,3,Science,7,2,5,Yes,
+22,2026-07-20,28,1,Arts,6.5,6,3,Yes,Great campus life
+34,2026-07-20,17,4,Engineering,7,4,3,Yes,Need more study spaces
+31,2026-07-22,19,1,Engineering,6,2,5,Maybe,Need more study spaces
+37,2026-07-29,28,5,Business,6,4,3,Yes,Library hours are too short
+13,2026-08-06,25,4,Engineering,8,2,4,Maybe,Too much homework
+40,2026-08-06,25,4,Engineering,8,2,4,Maybe,Too much homework
+17,2026-08-21,19,3,Business,7,6,3,Maybe,Hostel wifi is unreliable
+1,2026-09-02,16,2,Engineering,0.0,10,1,No,Haven't slept before exams
+12,2026-09-03,28,5,Science,8.5,1,4,Maybe,Exams are stressful
+38,2026-09-07,25,4,Science,6.5,6,3,No,Great campus life
+23,2026-09-11,27,4,Arts,7.5,1,5,Maybe,Good balance overall
+11,2026-09-20,20,4,Law,6.5,6,4,No,
+33,2026-09-20,20,3,Law,7.5,2,4,Yes,
+4,2026-09-27,21,2,Arts,5,4,4,No,Professors are supportive
+5,2026-10-01,22,5,Science,5.5,2,4,No,Good balance overall
+8,2026-10-03,19,3,Medicine,5.5,6,3,Yes,Cafeteria food is pricey
+6,2026-10-06,18,5,Science,8.5,4,3,No,Library hours are too short
+39,2026-10-06,18,5,Science,8.5,4,3,No,Library hours are too short
+24,2026-10-14,20,1,Engineering,8.5,1,5,Maybe,Professors are supportive
+14,2026-10-18,26,1,Law,6,7,2,Yes,Wish there were more sports events
+20,2026-10-18,20,5,Arts,6,4,4,Maybe,Exams are stressful
+21,2026-10-25,18,2,Arts,7.5,4,5,Yes,Great campus life
+16,2026-10-26,17,3,Business,5.5,4,4,Maybe,Too much homework
+29,2026-10-26,21,4,Other,8,2,5,Yes,Cafeteria food is pricey
+28,2026-11-02,20,4,Computer Science,6.5,2,4,Yes,Great campus life
+36,2026-11-14,17,5,Science,7,5,5,No,Too much homework
+9,2026-11-15,28,2,Business,5.5,6,4,Yes,Cafeteria food is pricey
+26,2026-11-16,24,2,Law,5.5,4,3,Yes,Wish there were more sports events
+30,2026-11-17,17,3,Computer Science,6.5,2,5,Yes,Wish there were more sports events
+3,2026-11-18,23,2,Other,6.5,10,5,Maybe,Stressed but happy?
+27,2026-11-19,18,1,Computer Science,6.5,2,4,No,Hostel wifi is unreliable
+32,2026-11-24,20,5,Computer Science,8,1,5,Maybe,Exams are stressful

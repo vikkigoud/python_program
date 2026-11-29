@@ -1,0 +1,11 @@
+date,age,year,department,sleep_hours,stress_level,satisfaction,recommend,comment
+2026-11-29,21,2,computer science,7,4,4,yes,  Good   labs  
+15/09/2026,19,1,Business,6.5,6,3,Maybe,Okay
+2026-11-29,abc,2,Arts,7,5,4,Yes,bad age
+2026-11-29,22,3,Law,8,5,7,Yes,satisfaction out of range
+2026-11-29,20,2,Underwater Basket Weaving,7,5,4,Yes,bad department
+,23,4,Science,7,5,4,No,missing date
+2026-11-29,24,2,Medicine,5,9,2,No,Long shifts
+2026-11-29,18,1,Engineering,7.5,3,5,Y,Loving it
+2026-11-29,25,3,Other,6,5.5,3,Maybe,stress not whole number
+2099-01-01,22,2,Arts,7,4,4,Yes,future date
